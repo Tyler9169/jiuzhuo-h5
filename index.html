@@ -306,12 +306,12 @@ function filter(){
   if(anchor&&active&&anchor.contains(active))active.focus({preventScroll:true});
   if(anchor&&window.scrollY>0)window.scrollBy(0,anchor.getBoundingClientRect().top-y);
  }
- var count=0;$('shelf').textContent='';
+ var count=0,shelf=$('shelf'),focused=shelf.contains(document.activeElement)?document.activeElement.dataset.ref:null;shelf.textContent='';
  shown.forEach(function(r,i){
   r.el.querySelector('.serial').textContent=(i<9?'0':'')+(i+1);
   r.sections.forEach(function(s){s.next.disabled=shown.length<2});
   if(!favs[r.id])return;
-  count++;var b=document.createElement('button');b.textContent=r.name+' · '+r.meta.textContent;b.onclick=function(){show(r)};$('shelf').appendChild(b)
+  count++;var b=document.createElement('button');b.textContent=r.name+' · '+r.meta.textContent;b.onclick=function(){show(r)};b.dataset.ref=r.id;shelf.appendChild(b);if(focused===r.id)b.focus({preventScroll:true})
  });
  $('sort').textContent=!online?'离线浏览':temporary?'本次收藏暂存，无法上报':problem?(queue.length?'等待同步 '+queue.length+' 条':'热度未更新'):queue.length?'正在同步 '+queue.length+' 条':'按全站开局次数排序';
  $('jump').textContent='我的收藏 '+count+' ↓';
