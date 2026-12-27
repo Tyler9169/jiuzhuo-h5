@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#104f3e">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://jiuzhuo-stats-9169.pages.dev; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <title>酒桌游戏 · 随手查</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -87,7 +87,7 @@ footer{padding:20px;color:#536659;font-size:14px;text-align:center;border-top:1p
 <div id="bar" class="extra"><input type="search" placeholder="搜游戏、别名或道具" aria-label="搜索游戏" id="query"><button id="random">随机来一局</button></div>
 <div id="countline" class="extra"><span id="count" role="status"></span><select id="stock" aria-label="全桌骰子上限" hidden><option value="0">不限颗数</option></select><button id="favs" aria-pressed="false">只看收藏</button><button id="reset">重置</button></div>
 <div id="empty" hidden>没有符合条件的游戏，试试重置。</div>
-<div id="sortline" class="extra"><span id="sort">按本机玩过次数排序</span><a href="#saved" id="jump">我的收藏 ↓</a></div>
+<div id="sortline" class="extra"><span id="sort">按全站开局次数排序</span><a href="#saved" id="jump">我的收藏 ↓</a></div>
 <div id="list"><article class="game card p2 p3 p4 p5" id="c12" data-name="花色接龙" data-terms="花色接龙 扑克牌 疯狂八点 换花色 疯狂八 "><details open><summary><span class="serial">01</span><span class="entry"><strong>花色接龙</strong><small>扑克牌 · <span class="meta"><span class="overview">2 / 3 / 4 / 5 人</span><span class="version p2">2 人 · 七张封花色</span><span class="version p3">3 人 · 盯住下家</span><span class="version p4">4 人 · 对坐送牌</span><span class="version p5">5 人 · 八点换方向</span></span></small><span class="heat extra"></span></span><span class="chev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><section class="version p2" data-n="2" data-dice="0" data-terms="七张封花色 博弈 去王 52 张，各 7 张，翻 1 张，余 37 张待摸"><h2>2 人 · 七张封花色 <em>约 4 分钟</em></h2><div class="gear">去王 52 张，各 7 张，翻 1 张，余 37 张待摸</div><blockquote><b>照着念就能开局</b><p>咱俩一人七张。跟花色或点数，八能改花色。你剩最后一张时，我就想办法封住你。</p></blockquote><ol><li>发牌者后出。底牌是 8 时按印的花色接。每次出一张，出 8 当场指定下一张的花色。</li><li>没牌可出就摸一张，能接可立刻出，否则换人。剩一张要说「最后一张」，漏说被对手在出牌前发现，补摸一张。</li><li>先清空赢。最后一张摸牌处理完还没清空，手牌少的赢，同数平。</li></ol><p class="eg"><b>举个例子</b>底牌红桃 9，你打黑桃 8 指定方块，对方只有红桃 2 就得摸。</p><p class="source">参考 Pagat · Crazy Eights，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section><section class="version p3" data-n="3" data-dice="0" data-terms="盯住下家 博弈 去王 52 张，各 5 张，翻 1 张，余 36 张"><h2>3 人 · 盯住下家 <em>约 4 分钟</em></h2><div class="gear">去王 52 张，各 5 张，翻 1 张，余 36 张</div><blockquote><b>照着念就能开局</b><p>一人五张顺时针接，八能改花色。谁只剩一张就报出来，上家可以想办法卡他。</p></blockquote><ol><li>发牌者左边先出，每回一张，同花色或同点都行。8 随时可出并指定花色，起牌是 8 则照牌面花色。</li><li>接不上摸一张，等下回再出。出到剩一张必须报数，漏报被下家行动前指出就补一张。</li><li>先出完赢，牌堆摸空比剩牌少，同少并列。</li></ol><p class="eg"><b>举个例子</b>甲剩一张，丙出 8 改梅花，甲手上只有方块 5，只能摸。</p><p class="source">参考 Pagat · Crazy Eights，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section><section class="version p4" data-n="4" data-dice="0" data-terms="对坐送牌 默契 去王 52 张，对坐一队，各 5 张，翻 1 张，余 31 张"><h2>4 人 · 对坐送牌 <em>约 5 分钟</em></h2><div class="gear">去王 52 张，对坐一队，各 5 张，翻 1 张，余 31 张</div><blockquote><b>照着念就能开局</b><p>搭档先跑完也算你赢。出八能换花色，看看能不能给对面铺路，不能报手牌。</p></blockquote><ol><li>发牌者左边起顺时针，每次跟一张同花色或同点牌。8 可随时出并指定花色，起牌是 8 按原花色。</li><li>不能接就摸一张并跳过。任一人清空，全队赢。</li><li>摸完牌堆仍无人跑掉，两队分别合计剩牌，少的队赢，一样平。</li></ol><p class="eg"><b>举个例子</b>你改成黑桃，下家接不上，搭档打掉最后的黑桃 4，你俩一起赢。</p><p class="source">参考 Pagat · Crazy Eights，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section><section class="version p5" data-n="5" data-dice="0" data-terms="八点换方向 反应 去王 52 张，各 5 张，翻 1 张，余 26 张"><h2>5 人 · 八点换方向 <em>约 6 分钟</em></h2><div class="gear">去王 52 张，各 5 张，翻 1 张，余 26 张</div><blockquote><b>照着念就能开局</b><p>五个人先顺时针，谁出八谁指定花色，还要当场反向。接不上摸一张就过。</p></blockquote><ol><li>发牌者左边先出。同花色或同点接一张，8 任何时候都能打。首张翻到 8 只看原花色，不反向。</li><li>出 8 后由原来的上家接。谁先清空谁赢。摸光时比剩牌少，同少并列。</li></ol><p class="eg"><b>举个例子</b>甲乙丙丁戊按圈坐，乙打 8 改红桃，轮回甲接，之后是戊。</p><p class="source">参考 Pagat · Crazy Eights，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section></details><button class="star extra" aria-label="收藏花色接龙" aria-pressed="false">☆</button></article>
 <article class="game dice p2 p3 p4 p5" id="d01" data-name="大话骰" data-terms="大话骰 骰子 吹牛骰 吹牛 劈骰 大话色 大话筛 喊骰 骰盅 "><details open><summary><span class="serial">02</span><span class="entry"><strong>大话骰</strong><small>骰子 · <span class="meta"><span class="overview">2 / 3 / 4 / 5 人</span><span class="version p2">2 人 · 轮流开盅</span><span class="version p3">3 人 · 三方轮庄</span><span class="version p4">4 人 · 隔座双打</span><span class="version p5">5 人 · 五家追叫</span></span></small><span class="heat extra"></span></span><span class="chev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><section class="version p2" data-n="2" data-dice="10" data-terms="轮流开盅 推理 10 颗，每人 5 颗和 1 个骰盅"><h2>2 人 · 轮流开盅 <em>约 4 分钟</em></h2><div class="gear">10 颗，每人 5 颗和 1 个骰盅</div><blockquote><b>照着念就能开局</b><p>只看自己的五颗。喊全桌至少有几个几，从 2 个起。1 只算 1，不百搭。你我交替，先赢两把的人胜。</p></blockquote><ol><li>各自暗摇一次。首把自选先手，后续顺时针轮换。首喊数量至少 2，点数一到六任选。下家能加数量重选点数，或数量不变提高点数。数量不能超过 10，上限 10 个 6，到了必须开。</li><li>每次只能由下家决定加叫或喊开，不能抢开。全桌亮骰，只验最后一口。1 只算 1，不百搭。数量够则喊开者输，不够则报数者输。</li><li>你我交替，先赢两把的人胜。</li></ol><p class="eg"><b>举个例子</b>末口喊 2 个 4，10 颗里只有 1 个 4，报数的人输。</p><p class="source">参考 大话骰盅游戏规则，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section><section class="version p3" data-n="3" data-dice="15" data-terms="三方轮庄 推理 15 颗，每人 5 颗和 1 个骰盅"><h2>3 人 · 三方轮庄 <em>约 4 分钟</em></h2><div class="gear">15 颗，每人 5 颗和 1 个骰盅</div><blockquote><b>照着念就能开局</b><p>只看自己的五颗。喊全桌至少有几个几，从 3 个起。1 只算 1，不百搭。三人轮换先叫，每人带一把，第三人即使没接话也亮骰。</p></blockquote><ol><li>各自暗摇一次。首把自选先手，后续顺时针轮换。首喊数量至少 3，点数一到六任选。下家能加数量重选点数，或数量不变提高点数。数量不能超过 15，上限 15 个 6，到了必须开。</li><li>每次只能由下家决定加叫或喊开，不能抢开。全桌亮骰，只验最后一口。1 只算 1，不百搭。数量够则喊开者输，不够则报数者输。</li><li>三人轮换先叫，每人带一把，第三人即使没接话也亮骰。每把输家记一次负，其他人不记。负场最少的赢，同少并列。</li></ol><p class="eg"><b>举个例子</b>末口喊 3 个 4，15 颗里只有 2 个 4，报数的人输。</p><p class="source">参考 大话骰盅游戏规则，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section><section class="version p4" data-n="4" data-dice="20" data-terms="隔座双打 推理 20 颗，每人 5 颗和 1 个骰盅"><h2>4 人 · 隔座双打 <em>约 4 分钟</em></h2><div class="gear">20 颗，每人 5 颗和 1 个骰盅</div><blockquote><b>照着念就能开局</b><p>只看自己的五颗。喊全桌至少有几个几，从 4 个起。1 只算 1，不百搭。对坐搭档，隔一个人是队友。不许互看，两队先赢两把的胜。</p></blockquote><ol><li>各自暗摇一次。首把自选先手，后续顺时针轮换。首喊数量至少 4，点数一到六任选。下家能加数量重选点数，或数量不变提高点数。数量不能超过 20，上限 20 个 6，到了必须开。</li><li>每次只能由下家决定加叫或喊开，不能抢开。全桌亮骰，只验最后一口。1 只算 1，不百搭。数量够则喊开者输，不够则报数者输。</li><li>对坐搭档，隔一个人是队友。不许互看，两队先赢两把的胜。</li></ol><p class="eg"><b>举个例子</b>末口喊 4 个 4，20 颗里只有 3 个 4，报数的人输。</p><p class="source">参考 大话骰盅游戏规则，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section><section class="version p5" data-n="5" data-dice="25" data-terms="五家追叫 推理 25 颗，每人 5 颗和 1 个骰盅"><h2>5 人 · 五家追叫 <em>约 4 分钟</em></h2><div class="gear">25 颗，每人 5 颗和 1 个骰盅</div><blockquote><b>照着念就能开局</b><p>只看自己的五颗。喊全桌至少有几个几，从 5 个起。1 只算 1，不百搭。五人顺时针轮叫，每人带一把，只结算最后对上的两人。</p></blockquote><ol><li>各自暗摇一次。首把自选先手，后续顺时针轮换。首喊数量至少 5，点数一到六任选。下家能加数量重选点数，或数量不变提高点数。数量不能超过 25，上限 25 个 6，到了必须开。</li><li>每次只能由下家决定加叫或喊开，不能抢开。全桌亮骰，只验最后一口。1 只算 1，不百搭。数量够则喊开者输，不够则报数者输。</li><li>五人顺时针轮叫，每人带一把，只结算最后对上的两人。每把输家记一次负，其他人不记。负场最少的赢，同少并列。</li></ol><p class="eg"><b>举个例子</b>末口喊 5 个 4，25 颗里只有 4 个 4，报数的人输。</p><p class="source">参考 大话骰盅游戏规则，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section></details><button class="star extra" aria-label="收藏大话骰" aria-pressed="false">☆</button></article>
 <article class="game card p2" id="c26" data-name="加州抢牌" data-terms="加州抢牌 扑克牌 加州速度 California Speed 双人专属 两个人"><details open><summary><span class="serial">03</span><span class="entry"><strong>加州抢牌</strong><small>扑克牌 · <span class="meta"><span class="overview">2 人 · 见对就盖</span><span class="version p2">2 人 · 见对就盖</span></span></small><span class="heat extra"></span></span><span class="chev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><section class="version p2" data-n="2" data-dice="0" data-terms="见对就盖 反应 去王 52 张，两人各拿 26 张暗牌"><h2>2 人 · 见对就盖 <em>约 3 分钟</em></h2><div class="gear">去王 52 张，两人各拿 26 张暗牌</div><blockquote><b>照着念就能开局</b><p>咱俩同时翻四张，八张里只要撞点，就抢着拿手上的牌盖住它们。先发完赢。</p></blockquote><ol><li>各在面前横排翻四张，遇到同点，谁先喊出点数谁就从自己的暗牌顶依次盖住该点的全部明牌，再重新找。</li><li>同时喊同一点就各盖自己一排的该点。喊了不同的点就各盖自己喊的点。没有同点就各收自己面前四摞压到手牌底，再翻四张。</li><li>暗牌先发完立即赢，同时发完平。三分钟未完比手上暗牌少，同少平。</li></ol><p class="eg"><b>举个例子</b>两排各有一张 9，你先喊九，就能连盖两张。</p><p class="source">参考 Pagat · California Speed，按本桌改编</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section></details><button class="star extra" aria-label="收藏加州抢牌" aria-pressed="false">☆</button></article>
@@ -199,23 +199,64 @@ footer{padding:20px;color:#536659;font-size:14px;text-align:center;border-top:1p
 <article class="game card p2" id="c55" data-name="三局排兵" data-terms="三局排兵 扑克牌 九张比阵 双人专属 两个人"><details open><summary><span class="serial">109</span><span class="entry"><strong>三局排兵</strong><small>扑克牌 · <span class="meta"><span class="overview">2 人 · 猜对面的阵型</span><span class="version p2">2 人 · 猜对面的阵型</span></span></small><span class="heat extra"></span></span><span class="chev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><section class="version p2" data-n="2" data-dice="0" data-terms="猜对面的阵型 策略 去王 52 张，各发 9 张，余 34 张不用"><h2>2 人 · 猜对面的阵型 <em>约 5 分钟</em></h2><div class="gear">去王 52 张，各发 9 张，余 34 张不用</div><blockquote><b>照着念就能开局</b><p>各把九张分成三组，排好才一起翻。每组三张加总，比对面同位置高就拿一局。</p></blockquote><ol><li>A 是一，J、Q、K 为十一到十三。不许看对方排法，三组都扣好再从左到右揭。</li><li>赢一组一分，同点都没分。比三组总得分，高赢同平。</li></ol><p class="eg"><b>举个例子</b>你把 K、4、3 放中路共二十，对方 9、7、2 共十八，中路你得一分。</p><p class="source">本桌玩法</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section></details><button class="star extra" aria-label="收藏三局排兵" aria-pressed="false">☆</button></article>
 <article class="game dice p2" id="d55" data-name="对面那一面" data-terms="对面那一面 骰子 翻骰迷宫 双人专属 两个人"><details open><summary><span class="serial">110</span><span class="entry"><strong>对面那一面</strong><small>骰子 · <span class="meta"><span class="overview">2 人 · 预测翻滚结果</span><span class="version p2">2 人 · 预测翻滚结果</span></span></small><span class="heat extra"></span></span><span class="chev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><section class="version p2" data-n="2" data-dice="1" data-terms="预测翻滚结果 空间 1 颗共用，桌面标出东南西北"><h2>2 人 · 预测翻滚结果 <em>约 4 分钟</em></h2><div class="gear">1 颗共用，桌面标出东南西北</div><blockquote><b>照着念就能开局</b><p>我把骰子摆好，让你看清六面。然后我报三个方向，你猜按顺序滚完以后，最上面是什么点数。</p></blockquote><ol><li>每次挑战先让猜方查看骰子，摆好后不许再碰。出题者说三步，每步沿指定方向翻过一条棱，不能平转。</li><li>猜方十秒内报一次，出题者当面按序翻，猜中一分。轮换各出四题，比高同平。</li></ol><p class="eg"><b>举个例子</b>向东、向西、向北，前两步抵消，最后原来朝南的一面向上。</p><p class="source">本桌玩法</p><div class="actions extra"><button class="play">玩过 +1</button><button class="undo" hidden>撤销</button><button class="copy">复制开场白</button><button class="next">换一局</button></div><a href="#top" class="up">回到选游戏</a></section></details><button class="star extra" aria-label="收藏对面那一面" aria-pressed="false">☆</button></article></div>
 <aside id="saved" class="extra"><h2>我的收藏</h2><p id="hint"></p><nav id="shelf" aria-label="收藏游戏"></nav><a href="#top" class="up">回到选游戏</a></aside>
-</main><footer>可以只记分，喝不喝随意。</footer>
+</main><footer>点「玩过 +1」记一局。星标按匿名浏览器去重，取消即减。仅同步匿名编号和操作。<br>可以只记分，喝不喝随意。</footer>
 <script>(function(){
 'use strict';
 function $(id){return document.getElementById(id)}
 function many(el,q){return Array.prototype.slice.call(el.querySelectorAll(q))}
 function read(k){try{var x=JSON.parse(localStorage.getItem(k));if(x&&typeof x==='object'&&!Array.isArray(x))return x}catch(e){}return {}}
-var key='jiuzhuo.h5.saved', heatKey='jiuzhuo.h5.rounds.v1', favs=read(key), rounds=read(heatKey),only=false,shown=[],last,previous=[],temporary=false;
+var key='jiuzhuo.h5.saved', favs=read(key),only=false,shown=[],last,previous=[],temporary=false;
 function store(k,x){try{localStorage.setItem(k,JSON.stringify(x))}catch(e){temporary=true}}
 if(!('open' in document.createElement('details')))return;
 function norm(s){return s.toLowerCase().replace(/筛子|色子/g,'骰子').replace(/\s/g,'')}
-function wins(s){return Number(rounds[s.key])||0}
+var endpoint='https://jiuzhuo-stats-9169.pages.dev/stats',online=location.origin==='https://tyler9169.github.io'&&!!window.fetch;
+var totals=null,problem='',busy=false,queue=[],sessions='jiuzhuo.h5.events.',identity='jiuzhuo.h5.anon',historyKey='jiuzhuo.h5.myrounds',mine=read(historyKey);
+function uid(){var bytes=new Uint8Array(16);crypto.getRandomValues(bytes);return Array.prototype.map.call(bytes,function(n){return ('0'+n.toString(16)).slice(-2)}).join('')}
+var user;
+try{
+ user=localStorage.getItem(identity);
+ if(!user||!/^[a-f0-9]{32}$/.test(user)){user=uid();localStorage.setItem(identity,user)}
+ for(var idx=0;idx<localStorage.length;idx++){
+  var name=localStorage.key(idx);if(name&&name.indexOf(sessions)===0){
+   var item=read(name);if(item.user===user&&item.event&&item.game)queue.push(item)
+  }
+ }
+ queue.sort(function(a,b){return a.at-b.at})
+}catch(e){temporary=true}
+function enqueue(game,op,event){
+ if(!online||!user||temporary){filter();return}
+ var item={game:game,op:op,user:user,event:event||uid(),at:Date.now(),key:uid()};
+ store(sessions+item.key,item);queue.push(item);filter();sync()
+}
+function refresh(){if(!document.hidden)sync()}
+function sync(){
+ if(!online||busy)return;
+ busy=true;
+ var item=queue[0],opt={credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'};
+ if(item){opt.method='POST';opt.headers={'Content-Type':'application/json'};opt.body=JSON.stringify(item)}
+ var ctl=window.AbortController?new AbortController():null;
+ if(ctl)opt.signal=ctl.signal;
+ var timer=setTimeout(function(){if(ctl)ctl.abort()},8500);
+ fetch(endpoint,opt).then(function(res){
+  if(!res.ok)throw Error(String(res.status));return res.json()
+ }).then(function(data){
+  if(!data.counts||typeof data.counts!=='object')throw Error('counts');
+  totals=data.counts;problem='';
+  if(item){queue.shift();try{localStorage.removeItem(sessions+item.key)}catch(e){}}
+ }).catch(function(e){problem=e.message==='429'?'稍后同步':'网络未连通'}).then(function(){
+  clearTimeout(timer);filter();
+  if(queue.length){setTimeout(function(){busy=false;sync()},problem&&problem!=='稍后同步'?15000:750)}
+  else busy=false
+ })
+}
+function record(s){return Array.isArray(mine[s.key])?mine[s.key]:[]}
+
 var all=many($('list'),'.game').map(function(el,i){
  var row={el:el,id:el.id,index:i,name:el.dataset.name,tag:norm(el.dataset.terms),box:el.querySelector('details'),star:el.querySelector('.star'),meta:el.querySelector('.meta'),heat:el.querySelector('.heat')};
  row.sections=many(el,'section').map(function(s){
   var v={el:s,key:row.id+'.'+s.dataset.n,n:+s.dataset.n,need:+s.dataset.dice,tag:norm(s.dataset.terms),title:s.querySelector('h2').firstChild.textContent.trim(),undo:s.querySelector('.undo'),next:s.querySelector('.next')};
-  s.querySelector('.play').onclick=function(){rounds[v.key]=wins(v)+1;store(heatKey,rounds);filter();keep(this)};
-  v.undo.onclick=function(){rounds[v.key]=Math.max(0,wins(v)-1);store(heatKey,rounds);filter();keep(s.querySelector('.play'))};
+  s.querySelector('.play').onclick=function(){if(!online||temporary)return;var event=uid();mine[v.key]=record(v).concat(event);store(historyKey,mine);enqueue(row.id,'play',event);keep(this)};
+  v.undo.onclick=function(){var event=record(v).pop();if(!event)return;store(historyKey,mine);enqueue(row.id,'undo',event);keep(s.querySelector('.play'))};
   v.next.onclick=function(){pick(row)};
   s.querySelector('.copy').onclick=function(){
    var btn=this,p=s.querySelector('blockquote p'),txt=row.name+' · '+v.title+'\n'+s.querySelector('.gear').textContent+'\n'+p.textContent;
@@ -225,7 +266,7 @@ var all=many($('list'),'.game').map(function(el,i){
   };
   return v
  });
- row.star.onclick=function(){if(favs[row.id])delete favs[row.id];else favs[row.id]=true;store(key,favs);filter()};
+ row.star.onclick=function(){if(favs[row.id])delete favs[row.id];else favs[row.id]=true;store(key,favs);enqueue(row.id,favs[row.id]?'on':'off')};
  el.querySelector('summary').addEventListener('click',function(){last=row});
  row.box.open=false;return row;
 });
@@ -237,16 +278,16 @@ function filter(){
  $('stock').hidden=k!=='dice';shown=[];
  all.forEach(function(r){
   var visible=[],liked=!!favs[r.id],ok=(k==='k0'||r.el.classList.contains(k))&&(!only||liked);
-  r.total=0;
+  var pair=totals&&totals[r.id]||[0,0];r.total=pair[0];
   r.sections.forEach(function(s){
    var match=ok&&(!p||p===s.n)&&(!cap||s.need<=cap)&&(r.tag.indexOf(t)>=0||s.tag.indexOf(t)>=0);
    s.el.hidden=!match;
-   if(match){visible.push(s);r.total+=wins(s);s.undo.hidden=!wins(s);s.undo.setAttribute('aria-label','撤销一局，当前 '+wins(s)+' 局')}
+   if(match){visible.push(s);s.el.querySelector('.play').hidden=!online||temporary;s.undo.hidden=!online||temporary||!record(s).length;s.undo.setAttribute('aria-label','撤销一局，当前 '+record(s).length+' 局')}
   });
   r.el.hidden=!visible.length;
   if(!visible.length){r.box.open=false;return}
   r.meta.textContent=visible.length===1?visible[0].title:visible.map(function(x){return x.n}).join(' / ')+' 人';
-  r.heat.textContent='本机玩过 '+r.total+' 次';
+  r.heat.textContent=totals?'全站 '+r.total+' 局 · '+pair[1]+' 人点星':online?(problem?'统计暂不可用':'读取热度中'):'离线版';
   r.star.setAttribute('aria-pressed',String(liked));r.star.setAttribute('aria-label',(liked?'取消收藏':'收藏')+r.name);r.star.textContent=liked?'★':'☆';
   shown.push(r)
  });
@@ -262,7 +303,7 @@ function filter(){
   if(!favs[r.id])return;
   count++;var b=document.createElement('button');b.textContent=r.name+' · '+r.meta.textContent;b.onclick=function(){show(r)};$('shelf').appendChild(b)
  });
- $('sort').textContent=temporary?'本次有效，未能存入本机':'按本机玩过次数排序';
+ $('sort').textContent=!online?'离线浏览':temporary?'本次收藏暂存，无法上报':problem?(queue.length?'等待同步 '+queue.length+' 条':'热度未更新'):queue.length?'正在同步 '+queue.length+' 条':'按全站开局次数排序';
  $('jump').textContent='我的收藏 '+count+' ↓';
  $('hint').textContent=count?'当前筛选下的收藏，点名称看规则。':'当前筛选下还没有收藏，点游戏右侧的星星即可。';
  $('count').textContent='共 '+shown.length+' 款';$('random').disabled=!shown.length;$('empty').hidden=!!shown.length;
@@ -274,6 +315,6 @@ $('query').oninput=filter;$('stock').onchange=filter;
 $('random').onclick=function(){pick(last)};
 $('favs').onclick=function(){only=!only;filter()};
 $('reset').onclick=function(){$('query').value='';$('stock').value='0';$('k0').checked=true;$('p0').checked=true;only=false;all.forEach(function(r){r.box.open=false});filter()};
-filter();document.body.classList.add('ready')
+filter();document.body.classList.add('ready');if(online){sync();document.addEventListener('visibilitychange',refresh);window.addEventListener('online',refresh);setInterval(refresh,60000)}
 })();
 </script></body></html>
